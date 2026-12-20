@@ -1,6 +1,5 @@
 # CV_PR3: Integrated Computer Vision Pipeline (OpenCV 5.0 + YuNet + YOLOv8)
 
-**Institute:** Red & White Skill Education  
 **Subject:** Deep Learning — PR 2 (Total Marks: 10)  
 
 ---
@@ -105,4 +104,4 @@ This project integrates **classical image processing** with modern **deep-learni
 - Jupyter Notebook
 
 ---
-Built for Deep Learning PR 2 submission at Red & White Skill Education.
+Built for Deep Learning PR 2 submission.
