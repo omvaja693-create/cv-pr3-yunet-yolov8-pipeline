@@ -91,12 +91,6 @@ This project integrates **classical image processing** with modern **deep-learni
 
 ---
 
-## 🎥 Explanatory Video Link
-- **Video Title:** `CV_PR3_YourName_GRID.mp4`
-- **Link:** [Google Drive / YouTube Link Here] *(Placeholder to be updated with your recorded video)*
-
----
-
 ## 🛠️ Tools & Technologies
 - Python 3.13 / OpenCV 5.0 (`opencv-contrib-python`)
 - Ultralytics YOLOv8
