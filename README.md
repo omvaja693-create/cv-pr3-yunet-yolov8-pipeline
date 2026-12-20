@@ -105,4 +105,4 @@ This project integrates **classical image processing** with modern **deep-learni
 - Jupyter Notebook
 
 ---
-🤖 Generated with [Claude Code](https://claude.com/claude-code)
+Built for Deep Learning PR 2 submission at Red & White Skill Education.
